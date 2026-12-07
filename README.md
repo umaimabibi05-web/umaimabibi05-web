@@ -1,7 +1,7 @@
 <div align="center">
 
 # Hi 👋 I'm Umaima!
-### Graphics Designer | Frontend Developer | Freelancer
+### Graphics Designer | Mern Stack Developer | Freelancer
 
 </div>
 I'm a Software Engineering student passionate about building practical and user-friendly applications. I enjoy learning new technologies, solving real-world problems, and continuously improving my development skills.
